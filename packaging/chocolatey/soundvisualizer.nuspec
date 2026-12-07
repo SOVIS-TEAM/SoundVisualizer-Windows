@@ -2,13 +2,13 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>soundvisualizer</id>
-    <version>2.3.4</version>
+    <version>2.3.4.20261208</version>
     <packageSourceUrl>https://github.com/SOVIS-TEAM/SoundVisualizer-Windows/tree/main/packaging/chocolatey</packageSourceUrl>
     <owners>sovis</owners>
     <title>SoundVisualizer</title>
     <authors>SOVIS Team</authors>
     <projectUrl>https://sovis-team.github.io/en/</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/SOVIS-TEAM/SoundVisualizer-Windows@main/packaging/msix/Assets/Square150x150Logo.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/SOVIS-TEAM/SoundVisualizer-Windows@abf05aa1ea23c1816f6161c66388a6332040182f/packaging/msix/Assets/Square150x150Logo.png</iconUrl>
     <copyright>SOVIS Team</copyright>
     <licenseUrl>https://github.com/SOVIS-TEAM/SoundVisualizer-Windows/blob/main/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>

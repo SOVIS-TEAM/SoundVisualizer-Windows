@@ -12,4 +12,8 @@ This folder is the source of the [`soundvisualizer`](https://community.chocolate
 2. In `tools/chocolateyinstall.ps1`, set `url64bit` to the new zip and `checksum64` to its SHA-256 (`Get-FileHash .\SoundVisualizer_vX.Y.Z.zip -Algorithm SHA256`).
 3. From this folder: `choco pack`, then `choco push soundvisualizer.X.Y.Z.nupkg --source https://push.chocolatey.org/`.
 
+For a package-only fix with the same app version, add the date as a fourth part, for example `2.3.4.20261208`.
+
+`<iconUrl>` points to a commit, not to `main`: Chocolatey copies the icon once, and it showed the default icon while the URL used `@main`. When the logo changes, point it to the commit that has the new logo.
+
 Every new version is reviewed by Chocolatey moderators before it appears.
